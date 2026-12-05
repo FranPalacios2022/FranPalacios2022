@@ -18,6 +18,7 @@ I'm the lead developer of the web team at a digital marketing agency, where I've
 
 ### Featured
 
+- [**wp-hardening-kit**](https://github.com/FranPalacios2022/wp-hardening-kit) — WordPress security plugin: hides the version, disables XML-RPC, blocks user enumeration, adds security headers and a Site Health check. Every protection toggleable, PHPUnit tests and CI on PHP 7.4–8.3.
 - [**inventory-api**](https://github.com/FranPalacios2022/inventory-api) — Secure REST API for inventory: JWT + role-based access, audited stock movements in DB transactions, all-or-nothing CSV import, 19 integration tests and CI.
 - [**proyectos-universidad**](https://github.com/FranPalacios2022/proyectos-universidad) — University projects (UTN FRC): Express/Sequelize APIs, React apps and a group full-stack project where I built authentication and authorization.
 
