@@ -1,6 +1,6 @@
 ## Hi, I'm Francisco
 
-**Web Developer** · WordPress · PHP · WooCommerce · JavaScript — Córdoba, Argentina · Information Systems Engineering student at UTN FRC.
+**Mid-Level Full Stack Web Developer** · WordPress · PHP · WooCommerce · JavaScript — Córdoba, Argentina · Information Systems Engineering student at UTN FRC.
 
 I'm the lead developer of the web team at a digital marketing agency, where I've worked on **20+ production projects**: online stores, e-learning platforms and corporate sites. I take projects end to end: development, customization, custom features, integrations, go-live, maintenance and evolution.
 
@@ -14,13 +14,18 @@ I'm the lead developer of the web team at a digital marketing agency, where I've
 
 ### Stack
 
-`WordPress` `PHP` `WooCommerce` `JavaScript` `HTML/CSS` `MySQL` `LearnDash` `Elementor` `Node.js` `Express` `React` `Sequelize` `Jest` `Git` `Linux`
+`WordPress` `PHP` `WooCommerce` `JavaScript` `HTML/CSS` `MySQL` `LearnDash` `Elementor` `Node.js` `Express` `React` `Sequelize` `Jest` `PHPUnit` `Git` `GitHub Actions` `Linux`
 
 ### Featured
 
 - [**wp-hardening-kit**](https://github.com/FranPalacios2022/wp-hardening-kit) — WordPress security plugin: hides the version, disables XML-RPC, blocks user enumeration, adds security headers and a Site Health check. Every protection toggleable, PHPUnit tests and CI on PHP 7.4–8.3.
+- [**wc-checkout-fields**](https://github.com/FranPalacios2022/wc-checkout-fields) — WooCommerce plugin to add custom checkout fields (text, dropdown, date), validate and save them on the order, and show them in the admin, emails and My account. HPOS and block checkout compatible, PHPUnit tests and CI.
 - [**inventory-api**](https://github.com/FranPalacios2022/inventory-api) — Secure REST API for inventory: JWT + role-based access, audited stock movements in DB transactions, all-or-nothing CSV import, 19 integration tests and CI.
 - [**proyectos-universidad**](https://github.com/FranPalacios2022/proyectos-universidad) — University projects (UTN FRC): Express/Sequelize APIs, React apps and a group full-stack project where I built authentication and authorization.
+
+### Currently learning
+
+**Laravel** for backend services — building [**woo-sync-api**](https://github.com/FranPalacios2022/woo-sync-api) in public: a Laravel API that syncs stock, prices and orders with WooCommerce (queues, signed webhooks, reconciliation). Progress is tracked in its [plan](https://github.com/FranPalacios2022/woo-sync-api/blob/main/PLAN.md).
 
 Client work for the agency lives in private repositories; project details are on my LinkedIn.
 
